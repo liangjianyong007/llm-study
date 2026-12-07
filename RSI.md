@@ -2,6 +2,7 @@
 ## 发展路径
 ## RSI 
    1、RSI: https://zhuanlan.zhihu.com/p/2078900380323279524
+   
    2、RSI  loop： 单agent RSI,muti-agent RSI。
 ## AutoResearch
    1、https://github.com/karpathy/autoresearch
